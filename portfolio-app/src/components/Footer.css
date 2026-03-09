@@ -1,0 +1,88 @@
+.footer-section {
+    padding-bottom: 2rem;
+    background-color: var(--bg-color);
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+    .footer-top {
+        flex-direction: row;
+        gap: 8rem;
+    }
+}
+
+.footer-top h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+}
+
+.footer-link,
+.address-col p {
+    display: block;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.2rem;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+}
+
+.footer-link:hover {
+    color: var(--text-primary);
+}
+
+/* Giant Typography */
+.footer-giant-type {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-giant-type span {
+    font-family: var(--font-heading);
+    font-size: clamp(6rem, 20vw, 25rem);
+    /* Extremely massive text */
+    font-weight: 800;
+    line-height: 0.75;
+    letter-spacing: -0.06em;
+    color: var(--text-primary);
+    display: block;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom {
+        flex-direction: row;
+    }
+}
+
+.footer-legal {
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-legal a:hover {
+    color: var(--text-primary);
+}

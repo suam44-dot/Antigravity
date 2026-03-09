@@ -1,0 +1,214 @@
+.works-section {
+    padding: 6rem 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.section-header {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 6rem;
+}
+
+@media (min-width: 768px) {
+    .section-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+}
+
+.section-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    text-transform: capitalize;
+}
+
+.section-meta {
+    display: flex;
+    font-size: 0.85rem;
+    font-weight: 500;
+    gap: 2rem;
+    max-width: 300px;
+    margin-top: 2rem;
+    text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+    .section-meta {
+        margin-top: 0;
+    }
+}
+
+.section-meta span:last-child {
+    opacity: 0.6;
+    text-transform: none;
+    line-height: 1.4;
+}
+
+/* Staggered Grid Mechanics */
+.staggered-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8rem;
+    /* Large gaps between rows */
+}
+
+.grid-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+@media (min-width: 900px) {
+    .grid-row {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 4%;
+    }
+}
+
+/* Image Wrappers */
+.img-wrapper {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    margin-bottom: 1rem;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    display: block;
+}
+
+.work-card:hover .img-wrapper img {
+    transform: scale(1.03);
+}
+
+/* Background flavors inspired by reference */
+.bg-green {
+    background-color: #d1dac5;
+}
+
+.bg-black {
+    background-color: #050505;
+}
+
+.bg-grey {
+    background-color: #f7f7f7;
+}
+
+.shape-bg {
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10%;
+}
+
+.graphic-element {
+    border-radius: 50%;
+    mix-blend-mode: multiply;
+    filter: contrast(1.5) grayscale(100%);
+}
+
+/* Card Sizing per Row */
+/* Row 1 */
+.row-1 .large {
+    flex: 0 0 55%;
+}
+
+.row-1 .small {
+    flex: 0 0 35%;
+    margin-top: 5vw;
+}
+
+/* Row 2 */
+.row-2 .full {
+    flex: 1 1 100%;
+}
+
+.row-2 .full .img-wrapper {
+    aspect-ratio: 21/9;
+    max-height: 60vh;
+}
+
+/* Row 3 */
+.row-3 .square {
+    flex: 0 0 40%;
+}
+
+.row-3 .square .img-wrapper {
+    aspect-ratio: 1/1;
+}
+
+.row-3 .graphic {
+    flex: 0 0 50%;
+    margin-top: 10vw;
+}
+
+.row-3 .graphic .img-wrapper {
+    aspect-ratio: 1/1;
+}
+
+/* Row 4 */
+.row-4 {
+    justify-content: center;
+}
+
+.row-4 .portrait {
+    flex: 0 0 30%;
+    min-width: 300px;
+}
+
+.row-4 .portrait .img-wrapper {
+    aspect-ratio: 3/4;
+}
+
+/* Typography for Captions */
+.work-caption {
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+}
+
+.work-caption h4 {
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+    font-size: 0.75rem;
+}
+
+.work-caption p {
+    color: var(--text-secondary);
+}
+
+.work-caption.center {
+    text-align: center;
+}
+
+.work-caption.align-right {
+    text-align: right;
+}
+
+@media (min-width: 900px) {
+    .align-right {
+        align-self: flex-end;
+    }
+}
+
+/* Animation trigger */
+.works-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.works-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,83 @@
+.approach-section {
+    padding: 4rem 0;
+}
+
+.approach-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    margin-top: 4rem;
+}
+
+@media (min-width: 900px) {
+    .approach-layout {
+        grid-template-columns: 1fr 2fr;
+    }
+}
+
+.approach-title-col {
+    /* Aligns to top by default */
+}
+
+.approach-content-col {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    max-width: 800px;
+}
+
+.metrics-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.metric-large {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--accent-color);
+    line-height: 1;
+}
+
+.metric-label {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.approach-text {
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    line-height: 1.6;
+    color: var(--text-primary);
+    font-weight: 400;
+}
+
+.approach-image {
+    width: 100%;
+    background: #f0f0f0;
+    overflow: hidden;
+}
+
+.approach-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    mix-blend-mode: multiply;
+    /* Helps integrate the dark UI mockup into the light theme */
+}
+
+.approach-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.approach-section.visible .approach-animate {
+    opacity: 1;
+    transform: translateY(0);
+}
